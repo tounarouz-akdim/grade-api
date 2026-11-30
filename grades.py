@@ -19,7 +19,7 @@ def weighted_average(grades):
             raise ValueError(f"invalid coefficient: {coef!r} (expected > 0)")
         total += value * coef
         coefs += coef
-    return round(total / coefs)
+    return round(total / coefs, 2)
 
 
 def module_status(average):
